@@ -1,0 +1,337 @@
+
+[2026-06-25T18:36:27Z] ========== Jamaica Valhalla Pipeline START ==========
+[2026-06-25T18:36:27Z] STEP 1 - Installing build dependencies
+[2026-06-25T18:37:59Z] STEP 1 COMPLETE
+[2026-06-25T18:37:59Z] STEP 2 - Clone and build Valhalla
+
+[2026-06-25T18:38:57Z] ========== Jamaica Valhalla Pipeline START ==========
+[2026-06-25T18:38:57Z] STEP 1 - Installing build dependencies
+[2026-06-25T18:40:40Z] STEP 1 COMPLETE
+[2026-06-25T18:40:40Z] STEP 2 - Clone and build Valhalla
+
+[2026-06-25T18:45:55Z] ========== Jamaica Valhalla Pipeline START ==========
+[2026-06-25T18:45:55Z] STEP 1 - Installing build dependencies
+[2026-06-25T18:47:47Z] STEP 1 COMPLETE
+[2026-06-25T18:47:47Z] STEP 2 - Clone and build Valhalla
+
+[2026-06-25T18:49:16Z] ========== Jamaica Valhalla Pipeline START ==========
+[2026-06-25T18:49:16Z] STEP 1 - Installing build dependencies
+[2026-06-25T18:50:39Z] STEP 1 COMPLETE
+[2026-06-25T18:50:39Z] STEP 2 - Clone and build Valhalla
+[2026-06-25T19:00:28Z] STEP 2 COMPLETE
+[2026-06-25T19:00:28Z] STEP 3 - Downloading Jamaica OSM extract
+[2026-06-25T19:00:42Z] OSM PBF: 38579446 bytes
+[2026-06-25T19:00:42Z] STEP 3 COMPLETE
+[2026-06-25T19:00:42Z] STEP 4 - Generating Valhalla config
+[2026-06-25T19:00:42Z] STEP 4 COMPLETE
+[2026-06-25T19:00:42Z] STEP 5 - Building routing tiles
+2026-06-25 19:00:42.550922174 [32;1m[INFO][0m Running valhalla_build_tiles with 8 thread(s).
+2026-06-25 19:00:42.550946107 [32;1m[INFO][0m Start stage = initialize End stage = cleanup
+2026-06-25 19:00:42.555012946 [32;1m[INFO][0m Parsing files for ways: /data/jamaica-latest.osm.pbf
+2026-06-25 19:00:42.555424689 [32;1m[INFO][0m Parsing ways...
+2026-06-25 19:00:43.569370738 [32;1m[INFO][0m Clarifying and fixing cul-de-sacs...
+2026-06-25 19:00:43.612482266 [32;1m[INFO][0m Added 111 culdesac roundabouts from 242 candidates.
+2026-06-25 19:00:43.612502298 [TIMING] src/mjolnir/pbfgraphparser.cc::clarify_and_fix took 0s
+2026-06-25 19:00:43.612510244 [32;1m[INFO][0m Finished with 62793 routable ways containing 937203 nodes
+2026-06-25 19:00:43.615913928 [32;1m[INFO][0m Sorting osm access tags by way id...
+2026-06-25 19:00:43.619301151 [32;1m[INFO][0m Finished
+2026-06-25 19:00:43.619909906 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseWays took 1s
+2026-06-25 19:00:43.621244843 [32;1m[INFO][0m Parsing files for relations: /data/jamaica-latest.osm.pbf
+2026-06-25 19:00:43.621832187 [32;1m[INFO][0m Parsing relations...
+2026-06-25 19:00:43.713897589 [32;1m[INFO][0m Finished with 147 simple turn restrictions
+2026-06-25 19:00:43.713913913 [32;1m[INFO][0m Finished with 0 lane connections
+2026-06-25 19:00:43.714092042 [32;1m[INFO][0m Sorting complex restrictions by from id...
+2026-06-25 19:00:43.714471655 [32;1m[INFO][0m Sorting complex restrictions by to id...
+2026-06-25 19:00:43.714572800 [32;1m[INFO][0m Finished
+2026-06-25 19:00:43.714867083 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseRelations took 0s
+2026-06-25 19:00:43.716077072 [32;1m[INFO][0m Parsing files for nodes: /data/jamaica-latest.osm.pbf
+2026-06-25 19:00:43.716084720 [32;1m[INFO][0m Sorting osm way node references by node id...
+2026-06-25 19:00:43.817657188 [32;1m[INFO][0m Parsing nodes...
+2026-06-25 19:00:45.160795713 [32;1m[INFO][0m Finished with 853199 nodes contained in routable ways
+2026-06-25 19:00:45.160811033 [32;1m[INFO][0m Sorting osm way node references by way index and node shape index...
+2026-06-25 19:00:45.274680407 [32;1m[INFO][0m Finished: max_osm_id 13961839430
+2026-06-25 19:00:45.274697386 [32;1m[INFO][0m Number of nodes with refs (exits) = 3
+2026-06-25 19:00:45.274699756 [32;1m[INFO][0m Number of nodes with exit_to = 20
+2026-06-25 19:00:45.274701321 [32;1m[INFO][0m Number of nodes with names = 47
+2026-06-25 19:00:45.274702932 [32;1m[INFO][0m Number of nodes with linguistics = 1
+2026-06-25 19:00:45.274704584 [32;1m[INFO][0m Number of way refs = 0
+2026-06-25 19:00:45.274705992 [32;1m[INFO][0m Number of reverse way refs = 0
+2026-06-25 19:00:45.274707777 [32;1m[INFO][0m Unique Node Strings (names, refs, etc.) = 44
+2026-06-25 19:00:45.274709345 [32;1m[INFO][0m Unique Strings (names, refs, etc.) = 9716
+2026-06-25 19:00:45.275008974 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseNodes took 1s
+2026-06-25 19:00:45.275055973 [32;1m[INFO][0m Sort nodes spatially within each tile using nxn grids where n = 32
+2026-06-25 19:00:45.275063415 [32;1m[INFO][0m Creating graph edges from ways...
+2026-06-25 19:00:45.304518300 [32;1m[INFO][0m Finished with 129865 graph edges
+2026-06-25 19:00:45.313836203 [32;1m[INFO][0m Sorting graph...
+2026-06-25 19:00:45.347227113 [32;1m[INFO][0m Nodes processed. Sorting begin and end nodes by edge.
+2026-06-25 19:00:45.371328969 [32;1m[INFO][0m Sorting begin and end nodes done. Populating edges...
+2026-06-25 19:00:45.374553601 [32;1m[INFO][0m Finished with 108654 graph nodes
+2026-06-25 19:00:45.374712133 [TIMING] src/mjolnir/graphbuilder.cc::BuildEdges took 0s
+2026-06-25 19:00:45.374773124 [32;1m[INFO][0m Writing tile manifest to /data/valhalla_tiles/tile_manifest.json
+2026-06-25 19:00:45.374799535 [32;1m[INFO][0m Reclassifying_V2 link graph edges...
+2026-06-25 19:00:45.391850297 [32;1m[INFO][0m Class: 0 exit count = 32
+2026-06-25 19:00:45.391865312 [32;1m[INFO][0m Class: 1 exit count = 55
+2026-06-25 19:00:45.391867096 [32;1m[INFO][0m Class: 2 exit count = 85
+2026-06-25 19:00:45.391868393 [32;1m[INFO][0m Class: 3 exit count = 68
+2026-06-25 19:00:45.391870660 [32;1m[INFO][0m Class: 4 exit count = 39
+2026-06-25 19:00:45.391872311 [32;1m[INFO][0m Class: 5 exit count = 7
+2026-06-25 19:00:45.391873578 [32;1m[INFO][0m Class: 6 exit count = 20
+2026-06-25 19:00:45.391874843 [32;1m[INFO][0m Class: 7 exit count = 0
+2026-06-25 19:00:45.393746938 [32;1m[INFO][0m Finished with 229 link edges reclassified.  Turn channel count = 186
+2026-06-25 19:00:45.393950656 [TIMING] src/mjolnir/linkclassification.cc::ReclassifyLinks took 0s
+2026-06-25 19:00:45.393967329 [32;1m[INFO][0m Reclassifying ferry connection graph edges...
+2026-06-25 19:00:45.410920094 [32;1m[INFO][0m Finished ReclassifyFerryEdges: ferry_endpoint_count = 0, 0 edges reclassified
+2026-06-25 19:00:45.411076547 [TIMING] src/mjolnir/ferry_connections.cc::ReclassifyFerryConnections took 0s
+2026-06-25 19:00:45.431932234 [TIMING] src/mjolnir/graphbuilder.cc::ComputeFerrySpeeds took 0s
+2026-06-25 19:00:45.431946173 [32;1m[INFO][0m Building 28 tiles with 8 threads...
+2026-06-25 19:00:45.432851256 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.432866407 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:00:45.433096713 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.433096715 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.433102017 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.433110839 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:00:45.433112543 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:00:45.433114790 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:00:45.433146702 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.433156199 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:00:45.433156363 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.433166118 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:00:45.433166401 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.433186235 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:00:45.433197365 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.433206544 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:00:45.707277453 [32;1m[INFO][0m Finished
+2026-06-25 19:00:45.707302066 [TIMING] src/mjolnir/graphbuilder.cc::BuildLocalTiles took 0s
+2026-06-25 19:00:45.707306869 [32;1m[INFO][0m Node Count = 108654
+2026-06-25 19:00:45.707308527 [32;1m[INFO][0m Directed Edge Count = 259730
+2026-06-25 19:00:45.707309971 [32;1m[INFO][0m EdgeInfo Count = 130998
+2026-06-25 19:00:45.707312268 [TIMING] src/mjolnir/graphbuilder.cc::Build took 0s
+2026-06-25 19:00:45.707321118 [32;1m[INFO][0m Enhancing local graph...
+2026-06-25 19:00:45.710624160 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.710625229 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.710666644 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.710672362 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.710913963 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.710917049 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.711159817 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.713741527 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:00:45.714964778 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:00:45.715634408 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:00:45.716657950 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:00:45.717059565 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:00:45.717296150 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:00:45.720759543 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:00:45.721106291 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:00:45.723358557 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:00:46.154730116 [32;1m[INFO][0m Finished with max_density 18.969767
+2026-06-25 19:00:46.154745066 [32;1m[INFO][0m internal intersection = 1174
+2026-06-25 19:00:46.155406158 [TIMING] src/mjolnir/graphenhancer.cc::Enhance took 0s
+2026-06-25 19:00:46.155424781 [32;1m[INFO][0m GraphFilter - nothing to filter. Skipping...
+2026-06-25 19:00:46.155428265 [TIMING] src/mjolnir/graphfilter.cc::Filter took 0s
+2026-06-25 19:00:46.155453056 [32;1m[INFO][0m Transit directory not found. Transit will not be added.
+2026-06-25 19:00:46.155464534 [32;1m[INFO][0m HierarchyBuilder
+2026-06-25 19:00:46.178601491 [TIMING] src/mjolnir/hierarchybuilder.cc::CreateNodeAssociations took 0s
+2026-06-25 19:00:46.203673451 [TIMING] src/mjolnir/hierarchybuilder.cc::SortSequences took 0s
+2026-06-25 19:00:46.515657530 [TIMING] src/mjolnir/hierarchybuilder.cc::FormTilesInNewLevel took 0s
+2026-06-25 19:00:46.517827474 [TIMING] src/mjolnir/hierarchybuilder.cc::RemoveUnusedLocalTiles took 0s
+2026-06-25 19:00:46.517858100 [32;1m[INFO][0m Done HierarchyBuilder
+2026-06-25 19:00:46.517881151 [TIMING] src/mjolnir/hierarchybuilder.cc::Build took 0s
+2026-06-25 19:00:46.518515576 [32;1m[INFO][0m Creating shortcuts on level 1
+2026-06-25 19:00:46.786197192 [32;1m[INFO][0m Finished with 2106 shortcuts superseding 21000 edges, average ~9 edges per shortcut
+2026-06-25 19:00:46.786209793 [32;1m[INFO][0m Creating shortcuts on level 0
+2026-06-25 19:00:46.831169718 [32;1m[INFO][0m Finished with 652 shortcuts superseding 10164 edges, average ~15 edges per shortcut
+2026-06-25 19:00:46.831188488 [TIMING] src/mjolnir/shortcutbuilder.cc::Build took 0s
+2026-06-25 19:00:46.831201020 [33;1m[WARN][0m Elevation storage directory does not exist
+2026-06-25 19:00:46.832343001 [32;1m[INFO][0m Adding complex turn restrictions at level 2
+2026-06-25 19:00:46.987749041 [TIMING] src/mjolnir/restrictionbuilder.cc::HandleOnlyRestrictionProperties took 0s
+2026-06-25 19:00:46.987772560 [32;1m[INFO][0m --Forward restrictions added: 4
+2026-06-25 19:00:46.987775127 [32;1m[INFO][0m --Reverse restrictions added: 4
+2026-06-25 19:00:46.987911351 [32;1m[INFO][0m Adding complex turn restrictions at level 1
+2026-06-25 19:00:47.014590461 [TIMING] src/mjolnir/restrictionbuilder.cc::HandleOnlyRestrictionProperties took 0s
+2026-06-25 19:00:47.014614329 [32;1m[INFO][0m --Forward restrictions added: 6
+2026-06-25 19:00:47.014617967 [32;1m[INFO][0m --Reverse restrictions added: 5
+2026-06-25 19:00:47.014763727 [32;1m[INFO][0m Adding complex turn restrictions at level 0
+2026-06-25 19:00:47.038802504 [TIMING] src/mjolnir/restrictionbuilder.cc::HandleOnlyRestrictionProperties took 0s
+2026-06-25 19:00:47.038825203 [32;1m[INFO][0m --Forward restrictions added: 18
+2026-06-25 19:00:47.038829417 [32;1m[INFO][0m --Reverse restrictions added: 19
+2026-06-25 19:00:47.038838971 [32;1m[INFO][0m Finished
+2026-06-25 19:00:47.038858094 [TIMING] src/mjolnir/restrictionbuilder.cc::Build took 0s
+2026-06-25 19:00:47.038869546 [32;1m[INFO][0m Validating, finishing and binning tiles...
+2026-06-25 19:00:47.257391674 [32;1m[INFO][0m Finished
+2026-06-25 19:00:47.257405258 [32;1m[INFO][0m Binning inter-tile edges...
+2026-06-25 19:00:47.282435098 [32;1m[INFO][0m Finished
+2026-06-25 19:00:47.282454797 [33;1m[WARN][0m Possible duplicates at level: 0 = 0
+2026-06-25 19:00:47.282459666 [33;1m[WARN][0m Possible duplicates at level: 1 = 0
+2026-06-25 19:00:47.282462951 [33;1m[WARN][0m Possible duplicates at level: 2 = 0
+2026-06-25 19:00:47.282570575 [TIMING] src/mjolnir/graphvalidator.cc::Validate took 0s
+2026-06-25 19:00:47.283417164 [32;1m[INFO][0m Cleaning up temporary *.bin files within /data/valhalla_tiles/
+2026-06-25 19:00:47.286326982 [TIMING] src/mjolnir/osmdata.cc::cleanup_temp_files took 0s
+2026-06-25 19:00:47.287178010 [TIMING] src/mjolnir/util.cc::build_tile_set took 4s
+[2026-06-25T19:00:47Z] Tiles built: 35 .gph files
+[2026-06-25T19:00:47Z] STEP 5 COMPLETE
+[2026-06-25T19:00:47Z] STEP 6 - Testing route Kingston to Montego Bay
+[2026-06-25T19:00:55Z] FAILED: valhalla_service curl failed
+
+[2026-06-25T19:01:17Z] ========== Jamaica Valhalla Pipeline START ==========
+[2026-06-25T19:01:17Z] STEP 1 - Installing build dependencies
+[2026-06-25T19:03:18Z] STEP 1 COMPLETE
+[2026-06-25T19:03:18Z] STEP 2 - Clone and build Valhalla
+[2026-06-25T19:13:30Z] STEP 2 COMPLETE
+[2026-06-25T19:13:30Z] STEP 3 - Downloading Jamaica OSM extract
+[2026-06-25T19:14:41Z] OSM PBF: 38579446 bytes
+[2026-06-25T19:14:41Z] STEP 3 COMPLETE
+[2026-06-25T19:14:41Z] STEP 4 - Generating Valhalla config
+[2026-06-25T19:14:41Z] STEP 4 COMPLETE
+[2026-06-25T19:14:41Z] STEP 5 - Building routing tiles
+2026-06-25 19:14:41.321153461 [32;1m[INFO][0m Running valhalla_build_tiles with 8 thread(s).
+2026-06-25 19:14:41.321172437 [32;1m[INFO][0m Start stage = initialize End stage = cleanup
+2026-06-25 19:14:41.322658454 [33;1m[WARN][0m Non-empty /data/valhalla_tiles/0 will be purged of tiles
+2026-06-25 19:14:41.324419918 [33;1m[WARN][0m Non-empty /data/valhalla_tiles/1 will be purged of tiles
+2026-06-25 19:14:41.325843962 [33;1m[WARN][0m Non-empty /data/valhalla_tiles/2 will be purged of tiles
+2026-06-25 19:14:41.337537781 [32;1m[INFO][0m Parsing files for ways: /data/jamaica-latest.osm.pbf
+2026-06-25 19:14:41.338012972 [32;1m[INFO][0m Parsing ways...
+2026-06-25 19:14:42.310585417 [32;1m[INFO][0m Clarifying and fixing cul-de-sacs...
+2026-06-25 19:14:42.342703794 [32;1m[INFO][0m Added 111 culdesac roundabouts from 242 candidates.
+2026-06-25 19:14:42.342722041 [TIMING] src/mjolnir/pbfgraphparser.cc::clarify_and_fix took 0s
+2026-06-25 19:14:42.342727180 [32;1m[INFO][0m Finished with 62793 routable ways containing 937203 nodes
+2026-06-25 19:14:42.343561680 [32;1m[INFO][0m Sorting osm access tags by way id...
+2026-06-25 19:14:42.347090945 [32;1m[INFO][0m Finished
+2026-06-25 19:14:42.347629055 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseWays took 1s
+2026-06-25 19:14:42.348959221 [32;1m[INFO][0m Parsing files for relations: /data/jamaica-latest.osm.pbf
+2026-06-25 19:14:42.349242383 [32;1m[INFO][0m Parsing relations...
+2026-06-25 19:14:42.440851673 [32;1m[INFO][0m Finished with 147 simple turn restrictions
+2026-06-25 19:14:42.440868405 [32;1m[INFO][0m Finished with 0 lane connections
+2026-06-25 19:14:42.441074438 [32;1m[INFO][0m Sorting complex restrictions by from id...
+2026-06-25 19:14:42.441505468 [32;1m[INFO][0m Sorting complex restrictions by to id...
+2026-06-25 19:14:42.441707304 [32;1m[INFO][0m Finished
+2026-06-25 19:14:42.441949416 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseRelations took 0s
+2026-06-25 19:14:42.443153381 [32;1m[INFO][0m Parsing files for nodes: /data/jamaica-latest.osm.pbf
+2026-06-25 19:14:42.443162058 [32;1m[INFO][0m Sorting osm way node references by node id...
+2026-06-25 19:14:42.536172640 [32;1m[INFO][0m Parsing nodes...
+2026-06-25 19:14:43.863679294 [32;1m[INFO][0m Finished with 853199 nodes contained in routable ways
+2026-06-25 19:14:43.863694588 [32;1m[INFO][0m Sorting osm way node references by way index and node shape index...
+2026-06-25 19:14:43.969437813 [32;1m[INFO][0m Finished: max_osm_id 13961839430
+2026-06-25 19:14:43.969462365 [32;1m[INFO][0m Number of nodes with refs (exits) = 3
+2026-06-25 19:14:43.969464930 [32;1m[INFO][0m Number of nodes with exit_to = 20
+2026-06-25 19:14:43.969466689 [32;1m[INFO][0m Number of nodes with names = 47
+2026-06-25 19:14:43.969469233 [32;1m[INFO][0m Number of nodes with linguistics = 1
+2026-06-25 19:14:43.969471069 [32;1m[INFO][0m Number of way refs = 0
+2026-06-25 19:14:43.969472661 [32;1m[INFO][0m Number of reverse way refs = 0
+2026-06-25 19:14:43.969475036 [32;1m[INFO][0m Unique Node Strings (names, refs, etc.) = 44
+2026-06-25 19:14:43.969477026 [32;1m[INFO][0m Unique Strings (names, refs, etc.) = 9716
+2026-06-25 19:14:43.969770943 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseNodes took 1s
+2026-06-25 19:14:43.969804495 [32;1m[INFO][0m Sort nodes spatially within each tile using nxn grids where n = 32
+2026-06-25 19:14:43.969811866 [32;1m[INFO][0m Creating graph edges from ways...
+2026-06-25 19:14:43.994829287 [32;1m[INFO][0m Finished with 129865 graph edges
+2026-06-25 19:14:43.998288009 [32;1m[INFO][0m Sorting graph...
+2026-06-25 19:14:44.025965018 [32;1m[INFO][0m Nodes processed. Sorting begin and end nodes by edge.
+2026-06-25 19:14:44.048549085 [32;1m[INFO][0m Sorting begin and end nodes done. Populating edges...
+2026-06-25 19:14:44.051468659 [32;1m[INFO][0m Finished with 108654 graph nodes
+2026-06-25 19:14:44.051536723 [TIMING] src/mjolnir/graphbuilder.cc::BuildEdges took 0s
+2026-06-25 19:14:44.051598411 [32;1m[INFO][0m Writing tile manifest to /data/valhalla_tiles/tile_manifest.json
+2026-06-25 19:14:44.051623249 [32;1m[INFO][0m Reclassifying_V2 link graph edges...
+2026-06-25 19:14:44.067672012 [32;1m[INFO][0m Class: 0 exit count = 32
+2026-06-25 19:14:44.067687835 [32;1m[INFO][0m Class: 1 exit count = 55
+2026-06-25 19:14:44.067690301 [32;1m[INFO][0m Class: 2 exit count = 85
+2026-06-25 19:14:44.067691988 [32;1m[INFO][0m Class: 3 exit count = 68
+2026-06-25 19:14:44.067693640 [32;1m[INFO][0m Class: 4 exit count = 39
+2026-06-25 19:14:44.067695477 [32;1m[INFO][0m Class: 5 exit count = 7
+2026-06-25 19:14:44.067697251 [32;1m[INFO][0m Class: 6 exit count = 20
+2026-06-25 19:14:44.067698785 [32;1m[INFO][0m Class: 7 exit count = 0
+2026-06-25 19:14:44.069416966 [32;1m[INFO][0m Finished with 229 link edges reclassified.  Turn channel count = 186
+2026-06-25 19:14:44.069560868 [TIMING] src/mjolnir/linkclassification.cc::ReclassifyLinks took 0s
+2026-06-25 19:14:44.069578140 [32;1m[INFO][0m Reclassifying ferry connection graph edges...
+2026-06-25 19:14:44.086480888 [32;1m[INFO][0m Finished ReclassifyFerryEdges: ferry_endpoint_count = 0, 0 edges reclassified
+2026-06-25 19:14:44.086596158 [TIMING] src/mjolnir/ferry_connections.cc::ReclassifyFerryConnections took 0s
+2026-06-25 19:14:44.106921342 [TIMING] src/mjolnir/graphbuilder.cc::ComputeFerrySpeeds took 0s
+2026-06-25 19:14:44.106936523 [32;1m[INFO][0m Building 28 tiles with 8 threads...
+2026-06-25 19:14:44.112245725 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.112275078 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:14:44.112920929 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.112921165 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.112937724 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:14:44.112942134 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:14:44.113029133 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.113040632 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:14:44.114008697 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.114043858 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:14:44.114830787 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.114857990 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:14:44.115412932 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.115429869 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:14:44.115694258 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.115707314 [33;1m[WARN][0m Time zone db /data/valhalla/tz_world.sqlite not found.  Not saving time zone information.
+2026-06-25 19:14:44.355564884 [32;1m[INFO][0m Finished
+2026-06-25 19:14:44.355588423 [TIMING] src/mjolnir/graphbuilder.cc::BuildLocalTiles took 0s
+2026-06-25 19:14:44.355593982 [32;1m[INFO][0m Node Count = 108654
+2026-06-25 19:14:44.355595734 [32;1m[INFO][0m Directed Edge Count = 259730
+2026-06-25 19:14:44.355597268 [32;1m[INFO][0m EdgeInfo Count = 130998
+2026-06-25 19:14:44.355599569 [TIMING] src/mjolnir/graphbuilder.cc::Build took 0s
+2026-06-25 19:14:44.355608295 [32;1m[INFO][0m Enhancing local graph...
+2026-06-25 19:14:44.357375847 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.357423607 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.357465505 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.357474628 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.360250939 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.360250941 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.360250951 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.360250979 [33;1m[WARN][0m Admin db /data/valhalla/admin.sqlite not found. Not saving admin information.
+2026-06-25 19:14:44.362052313 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:14:44.362376041 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:14:44.363401961 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:14:44.366989979 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:14:44.368639128 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:14:44.369913978 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:14:44.370186744 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:14:44.373082344 [32;1m[INFO][0m Disabled default speeds assignment from config
+2026-06-25 19:14:44.701195630 [32;1m[INFO][0m Finished with max_density 18.969767
+2026-06-25 19:14:44.701210176 [32;1m[INFO][0m internal intersection = 1174
+2026-06-25 19:14:44.701400499 [TIMING] src/mjolnir/graphenhancer.cc::Enhance took 0s
+2026-06-25 19:14:44.701428398 [32;1m[INFO][0m GraphFilter - nothing to filter. Skipping...
+2026-06-25 19:14:44.701435356 [TIMING] src/mjolnir/graphfilter.cc::Filter took 0s
+2026-06-25 19:14:44.701498242 [32;1m[INFO][0m Transit directory not found. Transit will not be added.
+2026-06-25 19:14:44.701516730 [32;1m[INFO][0m HierarchyBuilder
+2026-06-25 19:14:44.719446304 [TIMING] src/mjolnir/hierarchybuilder.cc::CreateNodeAssociations took 0s
+2026-06-25 19:14:44.744060975 [TIMING] src/mjolnir/hierarchybuilder.cc::SortSequences took 0s
+2026-06-25 19:14:45.054554247 [TIMING] src/mjolnir/hierarchybuilder.cc::FormTilesInNewLevel took 0s
+2026-06-25 19:14:45.056770800 [TIMING] src/mjolnir/hierarchybuilder.cc::RemoveUnusedLocalTiles took 0s
+2026-06-25 19:14:45.056802866 [32;1m[INFO][0m Done HierarchyBuilder
+2026-06-25 19:14:45.056827357 [TIMING] src/mjolnir/hierarchybuilder.cc::Build took 0s
+2026-06-25 19:14:45.057551550 [32;1m[INFO][0m Creating shortcuts on level 1
+2026-06-25 19:14:45.301462964 [32;1m[INFO][0m Finished with 2106 shortcuts superseding 21000 edges, average ~9 edges per shortcut
+2026-06-25 19:14:45.301477024 [32;1m[INFO][0m Creating shortcuts on level 0
+2026-06-25 19:14:45.343169365 [32;1m[INFO][0m Finished with 652 shortcuts superseding 10164 edges, average ~15 edges per shortcut
+2026-06-25 19:14:45.343187303 [TIMING] src/mjolnir/shortcutbuilder.cc::Build took 0s
+2026-06-25 19:14:45.343199448 [33;1m[WARN][0m Elevation storage directory does not exist
+2026-06-25 19:14:45.344216924 [32;1m[INFO][0m Adding complex turn restrictions at level 2
+2026-06-25 19:14:45.500764392 [TIMING] src/mjolnir/restrictionbuilder.cc::HandleOnlyRestrictionProperties took 0s
+2026-06-25 19:14:45.500789577 [32;1m[INFO][0m --Forward restrictions added: 4
+2026-06-25 19:14:45.500791880 [32;1m[INFO][0m --Reverse restrictions added: 4
+2026-06-25 19:14:45.500928795 [32;1m[INFO][0m Adding complex turn restrictions at level 1
+2026-06-25 19:14:45.530308475 [TIMING] src/mjolnir/restrictionbuilder.cc::HandleOnlyRestrictionProperties took 0s
+2026-06-25 19:14:45.530332858 [32;1m[INFO][0m --Forward restrictions added: 6
+2026-06-25 19:14:45.530335725 [32;1m[INFO][0m --Reverse restrictions added: 5
+2026-06-25 19:14:45.530485168 [32;1m[INFO][0m Adding complex turn restrictions at level 0
+2026-06-25 19:14:45.552212957 [TIMING] src/mjolnir/restrictionbuilder.cc::HandleOnlyRestrictionProperties took 0s
+2026-06-25 19:14:45.552235992 [32;1m[INFO][0m --Forward restrictions added: 18
+2026-06-25 19:14:45.552238789 [32;1m[INFO][0m --Reverse restrictions added: 19
+2026-06-25 19:14:45.552245216 [32;1m[INFO][0m Finished
+2026-06-25 19:14:45.552258323 [TIMING] src/mjolnir/restrictionbuilder.cc::Build took 0s
+2026-06-25 19:14:45.552267511 [32;1m[INFO][0m Validating, finishing and binning tiles...
+2026-06-25 19:14:45.725814523 [32;1m[INFO][0m Finished
+2026-06-25 19:14:45.725828289 [32;1m[INFO][0m Binning inter-tile edges...
+2026-06-25 19:14:45.759073032 [32;1m[INFO][0m Finished
+2026-06-25 19:14:45.759096751 [33;1m[WARN][0m Possible duplicates at level: 0 = 0
+2026-06-25 19:14:45.759100350 [33;1m[WARN][0m Possible duplicates at level: 1 = 0
+2026-06-25 19:14:45.759102375 [33;1m[WARN][0m Possible duplicates at level: 2 = 0
+2026-06-25 19:14:45.759194831 [TIMING] src/mjolnir/graphvalidator.cc::Validate took 0s
+2026-06-25 19:14:45.760129203 [32;1m[INFO][0m Cleaning up temporary *.bin files within /data/valhalla_tiles/
+2026-06-25 19:14:45.763140111 [TIMING] src/mjolnir/osmdata.cc::cleanup_temp_files took 0s
+2026-06-25 19:14:45.764152492 [TIMING] src/mjolnir/util.cc::build_tile_set took 4s
+[2026-06-25T19:14:45Z] Tiles built: 35 .gph files
+[2026-06-25T19:14:45Z] STEP 5 COMPLETE
+[2026-06-25T19:14:45Z] STEP 6 - Testing route Kingston to Montego Bay
+{"trip":{"locations":[{"type":"break","lat":17.997,"lon":-76.7936,"side_of_street":"right","original_index":0},{"type":"break","lat":18.4762,"lon":-77.8939,"side_of_street":"right","original_index":1}],"legs":[{"maneuvers":[{"type":2,"instruction":"Drive south.","verbal_succinct_transition_instruction":"Drive south. Then Turn right onto Retirement Crescent.","verbal_pre_transition_instruction":"Drive south. Then Turn right onto Retirement Crescent.","verbal_post_transition_instruction":"Continue for 40 meters.","bearing_after":191,"time":37.001,"length":0.038,"cost":338.051,"begin_shape_index":0,"end_shape_index":4,"verbal_multi_cue":true,"travel_mode":"drive","travel_type":"car"},{"type":10,"instruction":"Turn right onto Retirement Crescent.","verbal_transition_alert_instruction":"Turn right onto Retirement Crescent.","verbal_succinct_transition_instruction":"Turn right.","verbal_pre_transition_instruction":"Turn right onto Retirement Crescent.","verbal_post_transition_instruction":"Continue for 300 meters.","street_names":["Retirement Crescent"],"bearing_before":182,"bearing_after":269,"time":39.471,"length":0.286,"cost":63.217,"begin_shape_index":4,"end_shape_index":8,"travel_mode":"drive","travel_type":"car"},{"type":10,"instruction":"Turn right onto Retirement Road.","verbal_transition_alert_instruction":"Turn right onto Retirement Road.","verbal_succinct_transition_instruction":"Turn right.","verbal_pre_transition_instruction":"Turn right onto Retirement Road.","verbal_post_transition_instruction":"Continue for 1 kilometer.","street_names":["Retirement Road"],"bearing_before":170,"bearing_after":270,"time":89.564,"length":1.125,"cost":201.718,"begin_shape_index":8,"end_shape_index":29,"travel_mode":"drive","travel_type":"car"},{"type":15,"instruction":"Turn left onto Maxfield Avenue.","verbal_transition_alert_instruction":"Turn left onto Maxfield Avenue.","verbal_succinct_transition_instruction":"Turn left.","verbal_pre_transition_instruction":"Turn left onto Maxfield Avenue.","verbal_post_transition_instruction":"Continue for 1.5 kilometers.","street_names":["Maxfield Avenue"],"bearing_before":274,"bearing_after":194,"time":93.861,"length":1.251,"cost":156.697,"begin_shape_index":29,"end_shape_index":77,"travel_mode":"drive","travel_type":"car"},{"type":10,"instruction":"Turn right onto Spanish Town Road.","verbal_transition_alert_instruction":"Turn right onto Spanish Town Road.","verbal_succinct_transition_instruction":"Turn right.","verbal_pre_transition_instruction":"Turn right onto Spanish Town Road.","verbal_post_transition_instruction":"Continue for 2 kilometers.","street_names":["Spanish Town Road"],"bearing_before":237,"bearing_after":312,"time":135.964,"length":1.776,"cost":197.05,"begin_shape_index":77,"end_shape_index":120,"travel_mode":"drive","travel_type":"car"},{"type":23,"instruction":"Keep right to stay on Spanish Town Road.","verbal_transition_alert_instruction":"Keep right to stay on Spanish Town Road.","verbal_pre_transition_instruction":"Keep right to stay on Spanish Town Road.","verbal_post_transition_instruction":"Continue for 8 kilometers.","street_names":["Spanish Town Road"],"bearing_before":317,"bearing_after":317,"time":515.183,"length":8.488,"cost":565.539,"begin_shape_index":120,"end_shape_index":216,"travel_mode":"drive","travel_type":"car"},{"type":23,"instruction":"Keep right to take Nelson Mandela Highway.","verbal_transition_alert_instruction":"Keep right to take Nelson Mandela Highway.","verbal_pre_transition_instruction":"Keep right to take Nelson Mandela Highway.","verbal_post_transition_instruction":"Continue for 1.5 kilometers.","street_names":["Nelson Mandela Highway"],"bearing_before":235,"bearing_after":234,"time":75.048,"length":1.621,"cost":78.569,"begin_shape_index":216,"end_shape_index":228,"travel_mode":"drive","travel_type":"car"},{"type":18,"instruction":"Take the T3 ramp on the right toward Caymanas/Linstead/Ocho Rios.","verbal_transition_alert_instruction":"Take the T3 ramp on the right.","verbal_pre_transition_instruction":"Take the T3 ramp on the right toward Caymanas, Linstead.","verbal_post_transition_instruction":"Continue for 53 kilometers.","street_names":["T3"],"bearing_before":232,"bearing_after":240,"time":2437.989,"length":52.958,"cost":2280.255,"begin_shape_index":228,"end_shape_index":957,"toll":true,"highway":true,"sign":{"exit_branch_elements":[{"text":"T3","consecutive_count":1}],"exit_toward_elements":[{"text":"Caymanas"},{"text":"Linstead"},{"text":"Ocho Rios"}]},"travel_mode":"drive","travel_type":"car"},{"type":21,"instruction":"Take the Golden Grove / Claremont exit onto A1 toward Golden Grove/Claremont.","verbal_transition_alert_instruction":"Take the A1 exit.","verbal_pre_transition_instruction":"Take the Golden Grove / Claremont exit onto A1 toward Golden Grove, Claremont.","bearing_before":306,"bearing_after":300,"time":75.588,"length":0.705,"cost":72.237,"begin_shape_index":957,"end_shape_index":987,"sign":{"exit_branch_elements":[{"text":"A1"}],"exit_toward_elements":[{"text":"Golden Grove"},{"text":"Claremont"}],"exit_name_elements":[{"text":"Golden Grove / Claremont"}]},"travel_mode":"drive","travel_type":"car"},{"type":16,"instruction":"Bear left onto Golden Grove - Drax Hall Road/A1.","verbal_transition_alert_instruction":"Bear left onto Golden Grove - Drax Hall Road.","verbal_succinct_transition_instruction":"Bear left.","verbal_pre_transition_instruction":"Bear left onto Golden Grove - Drax Hall Road, A1.","verbal_post_transition_instruction":"Continue for 1 kilometer.","street_names":["Golden Grove - Drax Hall Road","A1"],"bearing_before":207,"bearing_after":179,"time":73.342,"length":1.016,"cost":82.165,"begin_shape_index":987,"end_shape_index":1017,"travel_mode":"drive","travel_type":"car"},{"type":18,"instruction":"Turn right to take the ramp.","verbal_transition_alert_instruction":"Turn right to take the ramp.","verbal_pre_transition_instruction":"Turn right to take the ramp. Then Turn right toward Bamboo.","bearing_before":161,"bearing_after":198,"time":1.843,"length":0.027,"cost":8.154,"begin_shape_index":1017,"end_shape_index":1019,"verbal_multi_cue":true,"travel_mode":"drive","travel_type":"car"},{"type":10,"instruction":"Turn right toward Bamboo/Browns Town.","verbal_transition_alert_instruction":"Turn right toward Bamboo.","verbal_succinct_transition_instruction":"Turn right toward Bamboo, Browns Town.","verbal_pre_transition_instruction":"Turn right toward Bamboo, Browns Town.","verbal_post_transition_instruction":"Continue for 21 kilometers.","street_names":["Golden Grove - Brown's Town Road","B11"],"bearing_before":203,"bearing_after":274,"time":1239.933,"length":20.594,"cost":1136.845,"begin_shape_index":1019,"end_shape_index":1812,"sign":{},"travel_mode":"drive","travel_type":"car"},{"type":9,"instruction":"Bear right toward Bamboo/Browns Town.","verbal_transition_alert_instruction":"Bear right toward Bamboo.","verbal_succinct_transition_instruction":"Bear right toward Bamboo, Browns Town.","verbal_pre_transition_instruction":"Bear right toward Bamboo, Browns Town.","verbal_post_transition_instruction":"Continue for 3 kilometers.","street_names":["Golden Grove - Brown's Town Road","B11"],"bearing_before":238,"bearing_after":252,"time":201.006,"length":3.348,"cost":177.77,"begin_shape_index":1812,"end_shape_index":1944,"sign":{},"travel_mode":"drive","travel_type":"car"},{"type":15,"instruction":"Turn left toward Bamboo/Browns Town.","verbal_transition_alert_instruction":"Turn left toward Bamboo.","verbal_succinct_transition_instruction":"Turn left toward Bamboo, Browns Town.","verbal_pre_transition_instruction":"Turn left toward Bamboo, Browns Town.","verbal_post_transition_instruction":"Continue for 400 meters.","street_names":["Golden Grove - Brown's Town Road","B11"],"bearing_before":318,"bearing_after":269,"time":22.801,"length":0.377,"cost":20.792,"begin_shape_index":1944,"end_shape_index":1967,"sign":{},"travel_mode":"drive","travel_type":"car"},{"type":10,"instruction":"Turn right toward Bamboo/Browns Town.","verbal_transition_alert_instruction":"Turn right toward Bamboo.","verbal_succinct_transition_instruction":"Turn right toward Bamboo, Browns Town.","verbal_pre_transition_instruction":"Turn right toward Bamboo, Browns Town.","verbal_post_transition_instruction":"Continue for 4 kilometers.","street_names":["Golden Grove - Brown's Town Road","B11"],"bearing_before":250,"bearing_after":322,"time":234.654,"length":3.86,"cost":211.482,"begin_shape_index":1967,"end_shape_index":2110,"sign":{},"travel_mode":"drive","travel_type":"car"},{"type":15,"instruction":"Turn left toward Bamboo/Browns Town.","verbal_transition_alert_instruction":"Turn left toward Bamboo.","verbal_succinct_transition_instruction":"Turn left toward Bamboo, Browns Town.","verbal_pre_transition_instruction":"Turn left toward Bamboo, Browns Town.","verbal_post_transition_instruction":"Continue for 2.5 kilometers.","street_names":["Golden Grove - Brown's Town Road","B11"],"bearing_before":336,"bearing_after":290,"time":136.552,"length":2.261,"cost":133.132,"begin_shape_index":2110,"end_shape_index":2195,"sign":{},"travel_mode":"drive","travel_type":"car"},{"type":10,"instruction":"Turn right toward Bamboo/Browns Town.","verbal_transition_alert_instruction":"Turn right toward Bamboo.","verbal_succinct_transition_instruction":"Turn right toward Bamboo, Browns Town.","verbal_pre_transition_instruction":"Turn right toward Bamboo, Browns Town.","verbal_post_transition_instruction":"Continue for 300 meters.","street_names":["Golden Grove - Brown's Town Road","B11"],"bearing_before":249,"bearing_after":296,"time":21.205,"length":0.343,"cost":21.536,"begin_shape_index":2195,"end_shape_index":2214,"sign":{},"travel_mode":"drive","travel_type":"car"},{"type":10,"instruction":"Turn right toward Bamboo/Browns Town.","verbal_transition_alert_instruction":"Turn right toward Bamboo.","verbal_succinct_transition_instruction":"Turn right toward Bamboo, Browns Town.","verbal_pre_transition_instruction":"Turn right toward Bamboo, Browns Town.","verbal_post_transition_instruction":"Continue for 800 meters.","street_names":["Golden Grove - Brown's Town Road","B11"],"bearing_before":218,"bearing_after":290,"time":49.055,"length":0.769,"cost":46.333,"begin_shape_index":2214,"end_shape_index":2252,"sign":{},"travel_mode":"drive","travel_type":"car"},{"type":15,"instruction":"Turn left onto Main Street/B3/B11.","verbal_transition_alert_instruction":"Turn left onto Main Street.","verbal_succinct_transition_instruction":"Turn left.","verbal_pre_transition_instruction":"Turn left onto Main Street, B3.","verbal_post_transition_instruction":"Continue for 500 meters.","street_names":["Main Street","B3","B11"],"bearing_before":254,"bearing_after":188,"time":24.96,"length":0.541,"cost":28.627,"begin_shape_index":2252,"end_shape_index":2274,"travel_mode":"drive","travel_type":"car"},{"type":9,"instruction":"Bear right onto Main Street/B11. Continue on B11.","verbal_transition_alert_instruction":"Bear right onto Main Street.","verbal_succinct_transition_instruction":"Bear right.","verbal_pre_transition_instruction":"Bear right onto Main Street, B11.","verbal_post_transition_instruction":"Continue on B11 for 24 kilometers.","street_names":["B11"],"begin_street_names":["Main Street","B11"],"bearing_before":130,"bearing_after":170,"time":1067.656,"length":23.612,"cost":1002.03,"begin_shape_index":2274,"end_shape_index":2922,"travel_mode":"drive","travel_type":"car"},{"type":15,"instruction":"Turn left onto Clark's Town - Florence Hall Road/B11.","verbal_transition_alert_instruction":"Turn left onto Clark's Town - Florence Hall Road.","verbal_succinct_transition_instruction":"Turn left.","verbal_pre_transition_instruction":"Turn left onto Clark's Town - Florence Hall Road, B11.","verbal_post_transition_instruction":"Continue for 8 kilometers.","street_names":["Clark's Town - Florence Hall Road","B11"],"bearing_before":327,"bearing_after":265,"time":374.352,"length":8.307,"cost":333.267,"begin_shape_index":2922,"end_shape_index":3047,"travel_mode":"drive","travel_type":"car"},{"type":10,"instruction":"Turn right to stay on Clark's Town - Florence Hall Road/B11.","verbal_transition_alert_instruction":"Turn right to stay on Clark's Town - Florence Hall Road.","verbal_succinct_transition_instruction":"Turn right.","verbal_pre_transition_instruction":"Turn right to stay on Clark's Town - Florence Hall Road, B11.","verbal_post_transition_instruction":"Continue for 5 kilometers.","street_names":["Clark's Town - Florence Hall Road","B11"],"bearing_before":270,"bearing_after":350,"time":226.985,"length":4.582,"cost":219.797,"begin_shape_index":3047,"end_shape_index":3212,"travel_mode":"drive","travel_type":"car"},{"type":15,"instruction":"Turn left onto A1/Falmouth Bypass.","verbal_transition_alert_instruction":"Turn left onto A1.","verbal_succinct_transition_instruction":"Turn left.","verbal_pre_transition_instruction":"Turn left onto A1, Falmouth Bypass.","verbal_post_transition_instruction":"Continue for 2.5 kilometers.","street_names":["A1","Falmouth Bypass"],"bearing_before":353,"bearing_after":248,"time":127.412,"length":2.744,"cost":124.689,"begin_shape_index":3212,"end_shape_index":3235,"travel_mode":"drive","travel_type":"car"},{"type":21,"instruction":"Take the exit toward Falmouth.","verbal_transition_alert_instruction":"Take the exit toward Falmouth.","verbal_pre_transition_instruction":"Take the exit toward Falmouth.","bearing_before":294,"bearing_after":282,"time":34.908,"length":0.442,"cost":39.898,"begin_shape_index":3235,"end_shape_index":3241,"sign":{"exit_toward_elements":[{"text":"Falmouth"}]},"travel_mode":"drive","travel_type":"car"},{"type":15,"instruction":"Turn left onto Market Street/B15. Continue on B15.","verbal_transition_alert_instruction":"Turn left onto Market Street.","verbal_succinct_transition_instruction":"Turn left.","verbal_pre_transition_instruction":"Turn left onto Market Street, B15.","verbal_post_transition_instruction":"Continue on B15 for 12 kilometers.","street_names":["B15"],"begin_street_names":["Market Street","B15"],"bearing_before":266,"bearing_after":183,"time":543.842,"length":12.026,"cost":529.357,"begin_shape_index":3241,"end_shape_index":3539,"travel_mode":"drive","travel_type":"car"},{"type":10,"instruction":"Turn right onto Falmouth - Montego Bay Road/B15.","verbal_transition_alert_instruction":"Turn right onto Falmouth - Montego Bay Road.","verbal_succinct_transition_instruction":"Turn right.","verbal_pre_transition_instruction":"Turn right onto Falmouth - Montego Bay Road, B15.","verbal_post_transition_instruction":"Continue for 18 kilometers.","street_names":["Falmouth - Montego Bay Road","B15"],"bearing_before":208,"bearing_after":285,"time":828.563,"length":18.314,"cost":753.807,"begin_shape_index":3539,"end_shape_index":3989,"travel_mode":"drive","travel_type":"car"},{"type":15,"instruction":"Turn left to stay on Falmouth - Montego Bay Road/B15.","verbal_transition_alert_instruction":"Turn left to stay on Falmouth - Montego Bay Road.","verbal_succinct_transition_instruction":"Turn left.","verbal_pre_transition_instruction":"Turn left to stay on Falmouth - Montego Bay Road, B15.","verbal_post_transition_instruction":"Continue for 400 meters.","street_names":["Falmouth - Montego Bay Road","B15"],"bearing_before":355,"bearing_after":293,"time":17.082,"length":0.366,"cost":17.896,"begin_shape_index":3989,"end_shape_index":4008,"travel_mode":"drive","travel_type":"car"},{"type":9,"instruction":"Bear right.","verbal_transition_alert_instruction":"Bear right.","verbal_succinct_transition_instruction":"Bear right.","verbal_pre_transition_instruction":"Bear right.","verbal_post_transition_instruction":"Continue for 1 kilometer.","bearing_before":265,"bearing_after":309,"time":112.18,"length":1.09,"cost":134.955,"begin_shape_index":4008,"end_shape_index":4050,"travel_mode":"drive","travel_type":"car"},{"type":10,"instruction":"Turn right onto Ramtallie Boulevard.","verbal_transition_alert_instruction":"Turn right onto Ramtallie Boulevard.","verbal_succinct_transition_instruction":"Turn right.","verbal_pre_transition_instruction":"Turn right onto Ramtallie Boulevard.","verbal_post_transition_instruction":"Continue for 3 kilometers.","street_names":["Ramtallie Boulevard"],"bearing_before":13,"bearing_after":107,"time":359.938,"length":3.484,"cost":442.644,"begin_shape_index":4050,"end_shape_index":4165,"travel_mode":"drive","travel_type":"car"},{"type":14,"instruction":"Make a sharp left onto Capital Heights.","verbal_transition_alert_instruction":"Make a sharp left onto Capital Heights.","verbal_succinct_transition_instruction":"Make a sharp left.","verbal_pre_transition_instruction":"Make a sharp left onto Capital Heights.","verbal_post_transition_instruction":"Continue for 200 meters.","street_names":["Capital Heights"],"bearing_before":258,"bearing_after":117,"time":27.29,"length":0.198,"cost":32.723,"begin_shape_index":4165,"end_shape_index":4173,"travel_mode":"drive","travel_type":"car"},{"type":5,"instruction":"Your destination is on the right.","verbal_transition_alert_instruction":"Your destination will be on the right.","verbal_pre_transition_instruction":"Your destination is on the right.","bearing_before":224,"time":0.0,"length":0.0,"cost":0.0,"begin_shape_index":4173,"end_shape_index":4173,"travel_mode":"drive","travel_type":"car"}],"summary":{"has_time_restrictions":false,"has_toll":true,"has_highway":true,"has_ferry":false,"min_lat":17.985924,"min_lon":-77.893694,"max_lat":18.480629,"max_lon":-76.793367,"time":9225.241,"length":176.554,"cost":9451.247},"shape":"k}lia@l`bnqCDFdAd@zKT|DDb@zfAT\\^DnwAkO?nCBxe@wDhqBbA~Qp[ds@lDbJtAnINjHy@tWaHjpAuAti@oA~VEnAs@hSuA|\\q@lPeA|XsAhe@wAjh@InEuA|e@hV|D~RbCzQpBjKpBfRrEj\\jMpQhHpMpG~EzCfFfD`LzH|EvD`GxEnFnEpDbCzXvUrJvHhHvFnQzOjX`VjNlMhNnN`CnCbB~AhMvKjHdIrC`DvFxJ~EzInHjM`F~GfD~CrEzDbEnBt]hQ~LrGpDlB~Q`M~CfBbZrQ`Aj@vL~G`IvGjInHvBfCz@xAt@bBv@dBqc@jj@eKnMsItJkOlSci@xp@_HrIsOpRkCdDgT|Wy@bAsAjBcDrDsHnJig@hp@wBrCm@z@kZj`@uKpO}BpCcDfEgTdYsFhGkMvPyQhUuVl[uSbV_U|Y}PtT_`@tf@qNvQgAhAmOfPmUpU}qAntA}BfCmD~FkGrGqMxL_JdJgGrGaIxHsArAcF|Ewf@xe@{o@zp@eFxF_a@bd@}q@jw@w@~@_SfUqYt[qt@l|@eHxHmd@lf@g_@da@yA~A}jAbrA{g@tk@mAnAsL|M_l@hp@k]x`@}QzSwfBfoBuMpN_UxWe_@db@il@bp@aXpYe@h@aOhPwXtZuDhEaDpDoKdLih@~k@cUpVgHxHqm@~q@cm@zo@gb@re@em@hq@uo@bt@mLrMkg@hn@}oAzxAiCxCmq@hx@ugCxrC}WrZcIdJol@hq@yaAxgAe`AxgAkQlRgRlQcL|NqKfN_EpHeH|UoBfKyApHsAbUtAluC`@xa@x@d~ANti@n@rdAbCrgD^rj@Jn^Nfg@hAr_AZtId@nSrCrq@tEvk@hE~e@fKjq@zJzm@vAfIlIt`@hK|`@xFpTrOtm@lG`SpSrn@dAxC`Lt[lUxl@zR~c@nX|l@xc@f~@|h@f|@`h@f|@txBfuDvmA~rBvbAv`Bbf@ry@zaEf|G`QpY~r@~kAh`@to@dA`BxB~CzVrc@rdC~fE`Zhh@tThXtItMdI|L`DpH|@`BxTtZjSxXtPzShJpPp@bE@hDy@dFwAxDe@t@_@j@qw@lfAkUrZw_@n[gUzPii@xd@y`@tYeHnF}CzBe`@jZqRpNeSlM{h@l`@wR~NwRnOqc@nc@aRlUa_@fg@wPnWqLhNyJbL{YlZqUjQmUfPeN`Iia@zQyQjGkS`GmX`Ic^pHuk@jMkg@|Kml@jNmz@fSgg@vKmb@hLuY`JsTjI{^bQs]|R{^jWeYdTkPbOkOzO{Yp]c\\`c@yMjSoL~SsSzb@aQza@{Qzm@iNnj@cF`[wDhWwClWcChd@{@dRa@nU?nSVfQt@~RrBfc@lEfg@fFv[tKfm@pX|tAzEb^bDx\\zAf\\xAda@JxZ[jd@aCrl@uDzb@gEn\\cBdPaB`PsFfa@gCfQgHtu@}Bpq@YvOQ`Od@xs@El{@y@h`@{B|^iFpf@mHl`@yGz[gHf[yJpe@{A`RsA|Rq@fSzCzgApEbfA?~RG|P{@vRsApOcBtPwCzPsDnS}G`UsNt_@mKlVkLhRwNlTqXlZ}V~XyWrYeMvMkJvOkJlQiMj[uIl\\yG~XwGr\\iHfXuQti@yElKuQtYqo@jx@kWp]oQh]cPha@aL~f@cDfYu@jV]pPGz`@j@jf@`@~f@r@voAPnc@p@`_ANrVIlNU|c@kEvk@gCbSiMjd@eMr[kPlZ}CfEwW`[aMlLsSdPe_@nRwUpJi]pLy\\lKyMrFqOhFc\\~OkNxHuPnLcPrM}XfWuL~NeVj\\{KvRwKxS_GxOsHjVsEtO{DdQqDzQsE`YoJbr@cHld@mNtk@iIbScIjScLhTyNfSsVxYgWhU_TlOoHhEeUfMg^tPmGhCqOhH}]tPg^zOq_@rP}GpDoc@rSqg@zUq\\xO{VbOkVbPcQxLc]|Ww\\r[_i@lg@{p@zj@yi@`]_\\lOiUxJw_@zLal@bOyq@lNeo@`O_j@xQ}^tQoZnRiXbTwo@~o@ogA`kAigA~jAwj@bj@sm@~d@_LvGc^tQi[bMy\\lKe_@vJauBze@_~Bzh@ibAnUs`@`KaZ`K}]vPqVlPm_@|Zmb@vb@oUvVeXpWeRdR{JxI{HzFyXbQuQrH_TbIm`@pI}h@pGwRjCsU~DcSvEoLjEwN~HwI`G}LzLyG|HqDfGwJ`WcBbG}B`PmAnV?|OnArTnKd_AzDb[lAxVYz[cD~a@iMlh@mRd_@}VxZuW|Sqa@nS{l@bUgPdJkSpK}RbQaLvOoJ|O_JbUyPbj@wOze@sN~ZyI|MqPfPyPvLaSzIoNdEmQdDwM`Bq]^aSe@eM{AuZoIwkCwaAmz@u\\w{Ack@cg@uM_YkDmRUmd@jA}YzEwN~C_X`Ke^hTwSjQ{MdReIfN_K~RiM`c@yW|wA_QjcAkXf`BuOr}@cTzmAeCvUgBjYIh^|@xkAOrx@}Cbi@{A`PkOd|@kPlp@uQ`{@mGtb@yElj@mK``C{Efl@cKbq@yLrm@wLtb@qYtz@gWfj@kPhZqh@~w@}`@ve@sYhZ}d@z_@qe@h\\qZlQmv@t]i|@~[gwChz@c{Btj@ix@fWyrBfi@}g@`Hs\\|CgE`@al@dCeg@?w}@{CosDeb@yn@_C_YCyqA~DgpAlQ{fAzMm\\fE{kAbAqoAuB}{HqZgm@mEmZeEwh@iJcaAy]gh@uWelEi}BmnAip@w{Acw@{SuKerCoxAybB{|@w]{Oo`@iNua@cJya@wGuc@eCcb@_@i^h@kSzAyT|B_VtCmXpCyZ|DcZxEmVnCyfA|Mwb@nFub@rGgEt@ea@pIm`@tJeb@xMom@`S}v@p[oaAl]cdAf`@_hAbb@wtAtg@cr@|Vch@tTik@d\\sn@hb@cx@tm@wtA|eAmgAbo@gVjKoGpCwHbD}m@~R_gAfWysAjQowApEey@q@se@_Ckg@}Eih@oGyc@qIuZoHq}@aZek@gVka@oTyiA_k@kq@sUgcAgV{r@iKia@gEa|@eEod@Uaz@x@si@Dwb@{Awk@gD{f@cFy[iFk}@{Qos@yN{d@mIca@}Ecm@{Gwm@qDwdAqDog@aBuRQuRb@qRxAub@tHqY~IiXxLeTfNiRvPeP~RkJrRsK~SkJxTcGpTwChTcFxXaD|^iExXyH|Z}Lb^kHfOqI`M}OnSq[p\\iXjVwUtVgPbUaPh[_Lb`@gGnZcD`b@aAle@]j`Ei@hn@sC|t@}Erl@qZzlBy[t`Bgg@dkCsLdc@_Vzm@wVlk@mPvl@{Hbf@yB~g@?xy@wAzn@qBzi@gBdc@yD|g@sIri@wRtg@a]dk@wk@fl@}sAzoAmh@tg@{KzLqWh]uS|^gR~_@mR|^eV~a@yQtSkw@pn@aNzJwThUeUf]eOdYsF`PkFfZeIdi@wI~w@gRtj@iYfj@_Yv[s\\vXam@jf@m`Axl@a_Bhr@uYdJ{bAvTew@pNcyB`e@ob@tMcx@lYeh@bVir@ze@{`Afw@kKrHgVbPch@vPoPnDof@bGudAXkv@mB{z@`Aoc@vEqf@fN{_@nPm[~SeSvVaJnLa\\lf@e`@~m@u^xh@aa@`d@eo@vt@sSf\\_LpVyGlRqErRsCtQiE|d@aG`}@qJvz@wPbaAmIfl@oB|XsBzf@a@v\\c@xw@eAl_@mDnZkHhZyJ~W{FvMcNrSmPjU_OjRgg@vl@um@zn@cUbX{OpSe`@~k@qa@di@cpAvvAoy@j{@cr@xaAkh@zp@c|@bz@k`Ats@gl@pb@{}AzfAqUfLoQzIqh@|Wmj@rSam@vQga@`Lyd@jI_eAbTwp@pQgvA`n@_cAjg@ui@|[oYtNs`@tQcc@jN}g@fOkw@jO}h@xHs|@lGc_@z@_tAM{u@yEci@yFojAkPqu@cHqq@cAy[r@sW~Bqx@rRk{@|Uaz@jV{z@zUegD~eA}dA~k@q{@zp@usEbtEegCzeCwk@`i@kb@~[i_@fSaYrMqv@lVajA|Zy`@`M}r@h[wl@v^_o@zh@_q@bq@om@~q@khAzlA}d@ne@uc@|e@gt@~q@y\\xRo`@~Mo`@zGgYdBgNRaRSuWkBsToDgU}Da^_Nu_@qUoXyUgUsU{WuWg]m\\mKgHoP_KoMsF}SgJga@{KiXeE{OmAa`@cB_IAqH`@sc@jDs[tEwNvBq`@bHgUnDuP~BwPrBuKn@sOVi^[yP}@sTuBmb@}HgZsHyY{KgOqIcVuN}RoOcTiSmd@ej@}e@uk@}HkKwZi_@kLsOmYqYoUuPqRcJ{HiDsJqCeFy@iFw@yDu@sDc@i_@qAeEEeB?}AFsJ~@oYlEiKlCaExAaEtA}OlI_PvJ{JpIsH~HmIzLwG`MiG~LgFnMeJhXob@dlAiHlS{GlR_J|V}H|SyHjR_GhNmFfLqIlPuF`KsRt[}ClH{DbHqQbY}QxVyNjToElGqGdKoDhGmCrGkBzEeAfEeAzFaApHm@~HOhFDvL`@tFf@`FvG~_@z@zI|Gz\\xBrNn@|O`Id`@hErGdAnAhBtA`Br@rAjA`GpBtIEvJU`Id@hJnA~HpAdMtA|QdE`OnBp]pClf@e@p\\l@bOh@tNbFxc@nZvNbIbKbG~StJdNtCtLm@xHs@dS_BpNxDpXxGhKfHpI~HrMhBzK[vU}Bl`@gFxJgC`I`BdCvAe@rCGvCZ|Bb@zAtApCnHtI|LnJxGzH~AlDrBjGz@jFZ~BDpB@tDYrDw@pDoA|AmBt@gWxGyKzG{DvCyCdDoC~C{VhYiNrOg@lA[zABdBP`Bj@jCnDzJfOnYdH`Lx@jBt@nB`@xBTnBXbG[zGgApNeJ|b@mIrW}EjM_GfLiDxEgB|AqBbAgHlBiD|A{DfDw@rAs@tDLxCPvAl@tAzTr[p@lCZxBl@lFpAxNJpFD`Gi@fEuCrIwRxh@kEpKiGrIsF~FkBlBcAzBm@bBWlBMpCJjCt@bFbEtY\\nC@~BUzBe@lB_IdNmJvLqIbH{HfEmHjBu_@bEcErAwDfBcEjBmDdCgDtEwCjFcB`Is@tI@fGr@dGvDvJ|LnNfa@`^z^`\\~Q|ObAnAp@~AfA|Ff@tGXtGClP`@`Tf@lNFxF_AnPaAdEgAvCiB|CcJrIaCvC}AdDWdAa@tCoApMo@jCuFdM{@hC?nCTnBl@bDvCnMHvBU~AWr@c@jA_A`A}KfHaKdFiAp@{@|@y@bAm@tAo@zCe@fCoArL_AhDgA|BoHbG{DfDkAzAy@~@_AjAkAtBkDrGeBxCkC`DwGvGoC|B_FvCaHbEuB~AgCdCsHfHyCfDuA`AaB|@aDvAuGpBwm@tPqd@rJ{DpA{EvCsCzD_EnK_K`ZkN|U_H|LuQ~c@oBjDm@nAeBjAa\\jLmDnCuAdB}DzG_L~VkBjI{@xHWj^eChVO`CAvCn@`MlApLl@pJ]zIuMri@_IrXeIpX{E~N_ClN{BfNqDpMkExIoHdLie@rTsOrJaDbCeHjFyAd@iBPaB[oGeIqAq@{COs]bEuMnBiKh@gXzAyf@jD{r@bHkZtDkRjCo]tMyFp@eEEmGw@sh@_QcK}Dmb@wXeZwNcH}AwKmAu{@uD_J@uJfAgo@zPi\\fLmRlEaH|ByThJkv@`b@}\\xU_YvOqPhIoSnGus@xNea@nJ}d@rLk_@`LoY|GgkAh_@uk@vN}j@xLeDhBuD~Ee\\r_AaW~i@oO`XgNvPa`@`_@skApv@_r@te@_IrEqDhDiG`GwAfBwAfB{BjGiB|GHtGdA`HxGhW`Rfz@lM`l@XtM_AlQ{EvRgO`a@kr@poBgZzv@ya@fiAuLh^}CjOGxIfBrNzBvNrAlJDxJiCtMwMl^qAhLoAdVv@fO~ClNbJrSbIdS~EhPr@pIaArNcFbNkLxMg_@la@_Wz[gKhQiBbGu@zGb@`I~AnMp@jLQ~Fa@nHo@tITpFzBdHtNzOlJrJvHzHnBxH@hJoAfHyEdEuIbEkLpBwKjCyDrBuElDsDdG}AtD]vFt@xFxCtH~AbEb@hDDpBm@rCuA`DiFvGqEvGsC~DkDdGcClGgArD?xDj@vEvAbFpDdIhDdEtDdEfEpFdBnFR~E]fLkCjGaGbGaKdHkMbGqEt@wGb@_ZBiUDyNnAyIhCcDlAqClC}BnEsBrQ_C`FeExDgEnBqU|FyEnCsDpCaIpK}Rra@eNxQyGhGuFfDuGjCyE`AoF|AqEnBaDjBkDtBcEzCoF|DqE~CoDhBsDzAwDpAoFlA{GpB}DvByExDkBrDiBtHoAbDaClDwDrCsJjGuFrDqE~DgH|GiE~FuBxCu@nC?vCr@rCpArBlD|ChF|DbFhCvIpBfJ`B|H~@lHj@nEf@`Et@vCjAlC|AlBrBzB|DbCzFbAdEHrBMfBWtAs@bCaBjE_BbG{CpL{DtPaDrS_AtNa@fMOjD_ApEqG|L}A|DoA|GcBxIyChHcGhKeEdI{FxOuEzKiGnNmEnK}BbLsA|EoChGmBjCcB~B{E|DsFtDuHnC_JtDyJhCyUxEmg@pIiIhCoK|GgU|TwShV_IrJiElFiG`IcFfIoCvFoClH}AxMOnLB~Gd@pHvA~GdI`PtBzIt@hIa@xMw@hOS`NJhOB`MIvCg@z@_An@gDv@{Fp@sDvA_DlBwAzAwAxEi@nD[rGJ`IJ~HrA|MzCdOrE|MnCvFvHtGdBfCV`D[|CqFpH{CpDcB|Cq@dFHhJbA~DbFxFdDjDfBzDlAbFXlLLnMHtID`Ls@pJiAdJm@dLGjMR~SXxIv@fHbEhQT|DYfCiAxCiIlJ_EzFuAbDaArFoBhPwA|EmDbGuEtDiFpCcGbAkIHwCTsBjAq@|AMjBLlAxAlFzA`Hj@zHn@zHLjLa@tGo@bGmBpGwGtLkD`E{C~BkNrH}DbEsDpIeF~QaCtHeBtCeGnGsCdI{ApIsBrT_BpOgCxRoDlP{ChQsEbNoFzK}PfS_OjMkQfNoM~HmTlIkXxEeVNsLq@wLsAgr@{OuGy@_IPeKpBuH|D}F|Eug@vk@aUzYgEfG_IfGmVrJ_GjD_JbKkA`Do@jFdAbN|@hFEvEaAfDkE`EyVpRgJrKq@hCUhEj@dLFxDs@|DaAbBqQ|JeD~DsChIuArIw@rL}AhY{ArKuC`K_Ul^gAxB_@nCwAvOs@xF}@~BgFlIsFhJsBbF{ClT{I|l@}CpEiFvDySnL{BlBgDjEmGvRkD`O}A|CkC|BoQrGaE~CuMlQmCfGgBtHcAxSy@nE}B`GgFhHkGxD_o@dMqCdAqCdCoBxDgDdMkRdh@{BhEsGbGiKvFyNnFqCnB_BxB_@fB^hDtArCdGdJ~AvFFrFuAjEgEhHsJzFyFdHu@dCC|E|@zEfHpOfArE?nEuE|TcD`WS|Ed@zH|BzMp@nGUtGcBlJiEbJ{[`Ye@nA?`Bh@|GCpBYxAi@v@cJnNsNhZoS`b@mGtLaM`OyBbCeDdA}BJeCNeLZ{DzBeD|EmF~PuGfOcFnLqEtHsJ`RuLxUuMd`@wLda@g[|p@iKnUqKhW_Vze@iPl`@qCzNiA|IyDfu@qAlJaCnIuHpSo@tIR|O@jJa@pJ{J|k@qDtSAjDn@`F|A~EfDjG`CxJ^pCIxE_ChRiEfMkBtD}BvAiDrBaMzCqEnBcEhE{ElJyAvB{BhAuFdBeRzE_K|CwRzKyl@~\\gn@b`@wi@l^oKfJ}EdHoAnFYfHe@rTGda@DjU?rFiAvHgVpz@uBlFaXjx@cKj[sMd]yVbf@aWtg@yM`\\oCpIgBbOi@|QiAhjAkAlXoBlRwBnMqIp]cKtj@wBpP{AtSOfVFtFb@rHvJvo@zC~WxBnZzDzS`ChFvCjEjpAliBzFtJzVvu@fEhJ~BrEdJvMvQj^|CpN\\xERz]`@tDlAvEbKlVlJz_@nAvEt@vHDf[|AfJ~C|GnKdOrO|X~Njc@`AlMAtHoAnL_CfNq@vLYpR|@~EtBxEdKbIrC`En@vBlWpjAdBlOj@fHWdKkDzVUhG^pKnCt\\nCtPrU~}@bAhFFfJyBxT?jHd@~CrA`DbTh`@vAnGtAlJpKjy@l@nI_@vGsArNiDjT}BrOQxFPnIbAjEfCjFdQzSfFrGlJ|TpAtFn@`FTxLh@dE|AvE`JzPtIlKn]nb@jKfKnB|FVjD_AzH_IlPwG|KoA`Es@dGcAzUEzIm@hKyDfWgD|Oc@vFDfG`@dUCpEs@hDsNv]qBjGa@fCqA|Ok@nF{@hDuDfJaA|GNnHpFlPlRt^vA|F|@rHvAj`@EvAu@bCgBjAkLzBqFdAgBfAmAlBi@pK_BzZ_BpGaCrFwHvJcGnD}LdIoChDwCvEmBv@yBVwOc@gQKaGt@gGnDk]x`@}ApCsBbGyApJ}AvGyAlC}AbAsCp@oD^qD\\iD~AaCpDYdD`@`Gd@lEdC`IlD`HzFlGpGhEvWzNtD`Ht@fGJtJ}ApLyF`To@zDD|BdAjCdBdA~PfDlErBzAjBr@dBLfBEnAc@bAsAdAal@pZ{C~CaBhGmGbg@eCnOaC`GmDtEoZ|UkCvEcAbGE`INbKiAhKgJh`@OlBPpClEjJp@lE\\~Eg@jKcOxt@}@pE{Lv`@AjCb@bCbGnKd@dCC`DsDfSc@|ERzEhAhMLvDcAxNk@rIb@zDbBfBfDdB`q@|LtM|DbTlJlH~DjRdPbGfF|q@jg@nDfDdGjL|EjLfBlD~DdFbd@v]jCzA`E`B`MnCpDxCv@fEm@vHcDxKsMvQmN`IePzEkIn@iMHq{@eBmH~@{EdBg^bU}CrDs@bF^dDnBzDrBdBrvAtx@rKdGbBpC^zDUjGkAlCcNzMiJzGsKjFw_AbUsDjAcC|BgBxCwDrCmF`CkIpA_c@jBy[`BaULgIe@mQiDuLmAcKZgL|B}J|G}AnDGbE`EzUIbHcAfE_BzAoW~M}GlHuDzEaDbKgA`TlB``@l@bNMxLHp_@{Ad]yFd`@aDxSgAvLkA~TYjFaArEsD~EwE`EyIhIgIlKuDdIqCpIi@bHb@nJxDtPrArE`C|HbDfLOhDsAfCgErAiEh@aJ]cV{BcEQwEFqA\\_BpB{@bCeGf\\{BnHwDbJoIvJ}L|IeWvLsCfDoBrD_B`Gw@vOMhVS`FcBjSFtMhAfOfE`[lCzTr@fIlBzIpBlG`DzEjVl[nP`SxOlM|\\~ZpHnFpFbDbLxExC|BfCbDbJfNdBdBxEpDpD~AzFhBvn@dHb`@`DnJfBrMdGxIdFvAvCB~Cc@tBgA|Cm@bB}M|TyGxK}EjKgGjPqAtMOzUh@d\\LpTe@|[~@rKxCnJ~LrOdGlI~DnJz@jGDlIa@zGmBnI}BvH}GlKcM|P}QfQgRlRwGdHuGbHyFxKy@lGJjEx@dFvI~b@dDlT|Ird@zBdEfEnDdGvClDpAbD~A`ApBTzB_@lCoCdF}CfEgGhIcGhL_BxJe@hKNlOfBnN~ExUrBbEhBbCnBjBnMpHzD`C~HfErG|BdAtAr@hAMjDa@nB{BtBuSzIaH|FoDbGgCxHc@lJf@tIzAvFpErKfIzP|GtLj@vBHnDGvBgClMiH`RyCvHwJ~^{AzJI|J^bKjBxHnDfHrApCjBrDnBxGPjCq@bGu@tD}DbJaJ`V}AvEeAzFNrK~AnQnDvSjY~B|RrDxJzBhNtFjOtIpJ|F~KdFrIlDtKjDlStDtV|DzMtBrFz@vWvAhFLjDCz@MjAQtO_GpGqEnC}C`DyEzBOrAQfEk@nEi@nBDvBXjBbAn@tA|CbQzBvPxA|DrDvLxDbGpDxFrEtGn`@jg@iDxi@RnAh@dAjAtArPjK`GjGrEvEhDjEvBnE~CdKbC~PnB|RdA|JpD|^nCna@tEr~@hCjf@lS~}CnEpx@p@fJhFb]p_@vgBfElVxNjoApPtrAzA`G~Ip_@nL~k@xAfMnDptAxE~rApCrt@fM~~CtRrgAl]rhCnK~w@fGpe@zBj\\|AjgAgCxz@uLjwCkCnl@eNbuDmGtpAq@lZu@dl@w@z`@sTnwA}@rNWzG_@dHHlDdAvK`A|HtBtLhDfM|HdXtQtn@|O~f@pEfRfIlc@zCdXzJf^xNhb@R`McCjH{HvFmMzDqF~@}BhAkB`BgA`D_ClLqCtT}DvSmEfOgJtSgHhKeEhKaAbIYnIp@`FrCzIvB~J]|CeAfBkB`AyF@gOgAwSaBuGs@aBFgBbA{A`DcGlNgDrKgBhK[`HTfIhC`GnDdE~F~DxLlBfIbC~D|A~EtEvDbGzD~KnBnLv@tMWxNUvI?hFtCtOpDvMfEfM`D|GxCzClJlD|MlGfHvFtFzG`EpKzFbV`EfVbBvKMfGoAhFcDjG_D|CgGxEeErEsDtGsA`GSfGp@hLfAhLrAlMDdJLnMTnHdArE~CpGbGhLfEhJ|@lGObG}AlJeC`JeCjK_@dH^rGvBzK`GfOnLzTvRzTpMxMbFfHlBzErAdHf@~Fq@hEoBrBwDvAgGViLSoJ\\gEr@sP|B{F~BwCbDaAnDVxBxAtF~GbN|EvO~Dl]nCrMzGzNrD`LxCdSMhKuAfI{AbEmU~YyIvKcFzJ_AdEQjF`AzHhDtPxChGrEjFrAxED|Do@hDeB~CuCzBsChA_FzC}EbFoO|QaNfKoGjDgKvCuPnFiGxBgD`D{CnE}CpJuAdIu@`JSxIb@jMfAtJbCpHtBxClDpC~EdCfKtAlPl@|FRxDz@`F|BtHzDzJbFrMdDhMtBbJ~AfJxDzAvAfBxDz@pEJtKq@`WZlMdDhK`EpHfExDbEtB~GRpLcAzLkAbK@zE|@vHpCtHrDrFrC`JxFpB|D~BrJlAfFhAjJb@`LUrOcBdNeEzNoFxN}CrNi@jOp@zJvCjR|@bJAnFyAdJwDpPaC|F}EhJkMtQgKvVyFd_@oBz\\{HrVoIpLk]|b@sQfa@oIb_@}B|MwDde@oBzK_Njb@cAnCcEjEoBxAqCbA{Eh@gFLqDW}BQuQsFmVsGcBu@cCyAwHwFwC}C{GgLoBsCsCuCeJuEuCeAkGqAuEGiDb@sDt@wH`CaF`Cch@dVeMnFqB~@wA|@gC|BsCtDsBnDcA`Di@rDY|Ea@bIi@lH_ArF_AdCsCnDkCxBcFxCoDzBgHtFaJvHoEjCwBdAkDbA_IxAeFf@qIp@sERiD?iPCmIQmIHeNj@mGd@iGvAsH|B_GtCuG|EwCxCgAdB_AjBYdBFvBTpBn@hBjBhC~E`EzA~@dBlAzBfBv@z@Jr@D`BWbC_@dBe@jAuApBuBjC_ClEgCpGwA~Eq@lDGpCOhHi@bH[fD{@hCuBpGaD`JgDtJwDzIaCfHgAhFa@bF[pHYxXMpGmBpPaArLcBnQg@tHWbGwAvSo@fG[~CcAzFkAvDyA|CgBdBeDtBoDdBgF`BmIv@iMp@}Rd@qL?yTdAqNdAsLfBiIjCsJdEuHtDuDjCkD~CeOfOcDfDkBlBiD~AyI|CcEjByDhCuCxCoD|G}AhI_A`Hw@rFHxIt@bDj@rBdE~FtGtHhI`HbAzAn@tAb@xBZhBJhB@~Bq@xD[bAy@tAaH`ImDtB}GxDaEfBkDr@uD@sEq@oFeBoEqCwGsGeH{IgN{WcDyDqFaEqGsCmKsBcJ]kHGub@t@uk@zD{JfByNxCaFjCuCxCiBpC_@nCZvChBnCfGnGbKrI~SfPzOlMvG`Jx@pBlA~Ck@`JyCjFeQdK{N`HkHzCyFhAsXjCkNvBuCp@oEdBkBfAiJtJyFbHyCnFgClGmArFg@bGH|G|@xHv@zD`@`Cv@|FDnDEhCSnF{@nEwA`FuOt`@eEpLc@jCc@vB{BhOObIe@vHoBjNwCnL}AhGQlDE~BNjHJjKYjAWj@g@f@mCxBuVtPyRpOkCtCkBjDoDpGkBvCoDxH}@`H_Dv^wAxKyBlCoCnAsGjAuN`@{z@jGed@zBo_BnE}FfLsUrv@{IfXqm@haCie@|bBiCn\\[xCgP|lAiMdjAgGjvByZhkBYhBuSxtAaR|iAkF`\\aKpn@}Gn\\aFrPqJnUgQ|`@kGbNeKnWiYhj@aDdIsW~k@we@vm@gCnE}D`H{Fjx@oEln@gB`Ve@nGuGr|@uA`RsFfu@]rEaCx]qNhtBsWffDqa@fcGm`@`nFm^hrEqEbu@uMlpB_F`PwHjNuHpM{HvOcHdOwGrQsGvVq^`aBqUxdAyEdYoC~UuA|Wm@bl@y@bg@{Fbl@vFh[t]~t@r}Ap}CpWjf@`E`IluAdlCjIdk@|Sjf@nLt^bErLfBzFfBtIvAhNtBfRUfPgCtQeJhVk{@vvB_U|i@iEvM}@xJu@|QsEdpA{Y|rI}[rPmc@zVo[jOsy@k@aPVkK|BiF~EeJ`MqS~XecAfuAiIfJ_MlIoVrT}\\nZgPdMoLbHxNjoDlAv\\t@fTe@~RsAlTiMr|Acv@hqJwOftA}SlsAyXxiA{Lni@edAf`Euf@niBeEfN_GjMcGzHqI|Fy]bQ}KtEiFpEgDxIkAzKaCpa@ef@juH_QpmCaWv}DaLndAmBfK}CjHmHfG_QxKyhBhx@ub@p[{g@jm@yEnJ_BbFIjGP|Mg@zQ{DhSaDtGwHrFcR~BeYw@cNsCuR{IsIeDuE_BeFa@yDXgEtAwMpG{YzOkIdE}IrBgOXid@?cQtBoOvFyh@dYqJvDgI`Cwp@pFkKnByIlCwFxD_FpHiHhNqGvHyIxG_JtFqM|C}KzAmMtAuGnAsGvBkMpHcc@bU_UbNoGvEsC`FoBhIq@zImBh{AYnNwBpKgDjH}HxLuPhUuo@|fAmhBtzC{p@jiA{n@jeAiVne@wGzPyHt]uG|^oBpP]pNVjh@xBlfBbAln@~@n]bJbm@fGta@zHxUjGxLdUv`@lF~QdFtc@B|Q{AlMiFfZaG`OgHhI}\\|Y{f@bi@iPbL_DlEmA|ELzGpBrMVjC?rCUzBaA|@aCV_G_@eGy@oEHkDZiFpB}JvKuAxCqAfGMzE|@|SOdCm@xAeAr@uAJoBe@eCaBgNcKyDuA_Eo@iEPqGtAkYhKoH~DmFtF{Wzb@wAfEc@vDHrE`@rLMvGy@fEmB`E_IdOkAdCoJvYgGlS}@zKWrN`ApKjP`e@xAfFz@lHFtGc@`FqA|FwB~CgKhGgFpEgExFsJ|OsHpHaHnDqI~C}SjDwK?yLwBsFM}E`@{FzAkJtIiEhEuJjCeHd@mF_@aFy@uWqHuSwDeMk@iHVgHpCeS`P}OlP_NnMmJzDsNvCaYjFcQvG{j@t`@o]~^mDpFaCjHDpI~AnLrEbM|BfLv@|Nu@tTeEjLsH|GiKxEuP~EuQhHuI~GwE`JcCjIcGtYcGpPeH|K_OdPsJzGcIvBkQfAmqB`FwP`AaMr@gNrAyRvGyLrEkMnRePp]oUd~@wGl[kD`MoIbb@eGtLgF`JyIfL_IfOkHtIsGnD}B`AsCJqIcAu]}Ik\\yEcFRgc@wJwS_CuI@}KbAqHjAwWhLkPxIuNlIcMfIsH~G}GfHwGxHyChE}BdCaDrDkGfE{GvB}JjE{JnGop@zY{LzE}IrDaLjAmLo@{Gi@mEk@qEEqCFeInBiX`F}CL{d@vE_c@bBeKk@cBTcFl@ga@hCrMxe@~Ohb@tPl\\xh@p{@fn@~_At}G`sK~^jw@~Udw@zNrfAfDfb@^n]Ltf@{Azb@gCzZcJvn@mJja@sJt\\eIjSyZxp@oNjX{aAblB_Rza@c]peAcEj]uGza@iFnq@]tk@vBji@zBfw@vP`@lRv@~JRrEXpD\\nC`@nNpEdJpDzGjCbAj@tRxKnFzBvh@d\\l@b@lNlK`EpD|I`IjH|FvHpFlAp@bJ`HrDnBfa@dNfm@pThp@dVxNlFhOpEhLzKjHjFfLbKpCnBfLpLrBvBjWhWpKzInHpHnHfFrCbCxCbCnJhKpGxGlD|DhFdFrFhF|FhFvJxHnEtDtKnIrFlErIzHzI`IfEvDxFbFzIbIfAbAlAfAhJbL~H~LzJrQlHdTpKn\\~W|s@hF|K~IlUjHxQpHvP|HnQ~FdKzE`IhF`KnFjLpF~IzKvMn@lAjShZdExJpBrIr@hGTrH]hLoArIeSx|@_AbGmMpo@_Lv_@sAtEoNzb@kQrg@sV~~@{AjIuBlLwArUXlOrBrM`E`M|FvIdHvGnI`HlHrF|EjF~D|HbHtRzHzRhJ|ShFjKfD`HtGdJdHtHlDjD`ClEtAzGhAxR`@tb@nA~KbA~JdAlIdAvKH`IBpHu@fGeCzFcIjHmGfCmDt@{IRyQbAyGb@uEr@sFfC}FbEyKjJmMrReF|Oe@xJP|HfAhHdAfHrCtGtR~]hE~LxA|L_@bMe@pIsCnLuL`UmHjGsMjGoKfGeLpMaIrOoDrN}Snw@gQvs@yBbUAbId@bEt@jDtAlGfA`CjC|DnC`DrJ`JxGfEpKxEbZdJx^dGdIvBnF|BdWdTtGxGnLtOxB`Fn@hDZnCBfHYzh@_@nSxFpf@bEjd@bDhVzDnUvFpRzVdu@r[vnAlEbPlb@r_BhMzh@|Lbd@dVtt@bn@poBjFpPdWvx@nb@dwAzA`ClA~@zBr@jDx@lBN`DFzDSz\\aCxLSlI\\nEPtBRhF`AlGdBdGlBhz@tXzw@bYr\\tMxCb@rCGrA[dFkBru@}^|f@iVxUwLtJiFvEkB|HqCpCe@tdAYd_AtA|DDxCRjAXfDfBreAvv@~EzEpIhIrAdAr@\\hATjOB||@eApg@c@rUUfIJfFd@fG|Aps@pTneBzj@|m@~RpiB`k@v`@hOlcAz\\xUzIz_@~Tlb@|]|FrGlNxTxKxOdLzMnUtSnLxNbn@~jA~pBvvDjUjZjMjJjLjGrNnE`a@jDhIx@`Ht@zFx@t`@lOpVpF|`@`Cfm@jFxVbAfME`DNlCd@vDrAd]lRtBzEh@tBLrBuArq@~@nW~C~RnAbD`BlBvAhA|Bz@leAhTvTtH~MfFtIxB|}@jJjdFlh@pT~DlwAj_@`kBrd@tXxGpBfA\\l@AxAuMrl@gNbk@wk@`gC{@hE]vDTla@AnEcB`OeAhGwAlEgUv[}BhF}AbGsyBnnKaCpFcBtCkD`B{E|Aos@dNaEXaFYmF{@qLwCoF]aKDgh@lDwGpAoFvAcXpNgLbHmdDhlDug@fm@sWva@enArnB}m@d~@eFtImBdGqCbJo@tOoJhoAW`PRjG~@jL@dIcBv\\iAjIqBzHmDzMq@lFo@lJ?nTJdJn@vIxCdYfC|UN~Sg@vOwK|kAqKdlCek@ltH}UdxCk@jNBjG|Ftt@AzRkApIuPna@mAtIo@xGyJtpBiAnF}BfFiF`JsQjZwqBtsCib@nl@iMlQgBzD}CdLmCjJoE|J}[xd@_Z|YeDtDoBvD{Vvm@gc@x~@mV~^uC`G{AfF{BjLqBfMsAtC_CnDaMtJ_a@ja@aDlEaDrG_e@fz@_EpFmLrIwKzIyEjEmExFaG`Mg\\|r@mBtC}HhJyBnDwBbFsKl\\oLv^iT|h@gBlCaAnA_I`Gi\\lQoIhG}GpIqKrNeStYgIzPwFbNqCjOuCn[kB|QqAfMy@bFcd@h`BcTvv@eKdUaAbGm@hGGxH@pE]pDiAjEcHdNoKtTgG|IyDnCqF|BkHlByGjByB|@yAhBiBfF}_@fhAmTny@uPbo@wF|UiX|kA_j@hiCiKni@_EdReDjPkBnRcBxUsC`g@{NdtBoMhv@iApNUfIzAlq@LvMI|IcJ`m@SbL\\dGr@tF`IjWtYb~@tVlm@nDzHxN~UdB~F`@bGaA`NGnIf@|IvCpNlDpFnDzBbGnA`LpAhJxAfDtB~BnDnWrm@`KlOxl@xh@zHpW|Fna@c@vK_Jn\\uStTs^hV{S|RcJlMsExJ{DtYgBno@Ht`@dB|NlN|s@vJz[vHpStOd[j\\zf@nKnIrLpItDzFdApCn@hMSpH}CfIoL~Nk`@z[mFzCaS|P}NlMsKlOqCzI}@tG^vIvBrGhCdDtExChJnFhFrDlCxDpBdGvCbPBjHm@rS_CxSyBvSMbVjCti@kBnQ{@~FgGdJaOxLcVlOmIzI_BxBkAfEE|d@YhFy@rE}Stm@qAvGqJnp@c@|\\PhFfAvMbJz[rQj`@pTjYlBnB|A`Ch@`ECxBeBtF{UvZuWbi@eO`^mAnFSfFVbNdCzS~A`Nl@xDfA`CdGfMb@zDSvI}D~WgEvLuAzBcWtWgBbCw@xAi_@rfAwEf`@mBtD}@p@iU~K}@p@]x@QjABhAVp@vAlBpHvEtAxA|BzGv@pJSrEyFx[oGdSqG|JkZfT_U|HmJxByCReEQsAAiA^}AdA}@z@k@rBA`Ch@rBjCzE|DtCd_@pNfC\\vDG`f@iPtCa@pDDvClAnBnDtEfS~DjL|ElKpH|F|DvEtApC^pEkApFgBrCsEfEuPjGgJjD}G~D{NhQmKfGo]nL}NvKqGbQuC|Me@rH^|GdFbS~BpTh@nKQlKkCxIaFxFsb@bj@yE~LkBlMVdWnBrK|I|[bBnKk@bL_EbOaMhTc@v@mFp]f@zIlCnGdG`KzIdGnVnM`BfBv@`DEbFcClJoRv_@}MhXaGfQsEpWcA`VrAdUS`JsEfLuLtJoTdL_OlMeNxNwM~GoJdHuIlO}GpN]dCJ|B\\zCrAxCzKzNpTlQ~WhKvBnAx@~@|@fCBhHqAbRoTxw@aIdSgXzd@sH|O_FjQgGx[mLrs@SpNTvE~BrQj@zF_@tFuEfLwOzRwZbZqM~IiCrDuDdPiC|QmJ`U_[lZwGhPmFrYa@~UnCph@rCvb@v@rDlA`BnBbBhk@nXlCdD|HxOx@pJ_AlKgU~c@oLfKo[`LoApAgBtC}@hE|@pXuAzPoBdEsC`GwDvDoEjAkR|@oYqBuEv@}ApBe@fBInCTpEx@nFlFzK`e@l`@|BtCfApCzAzIG`DMlCoAhDkMhTcBfJEvDzApMt@tKb@|KsQdWwKvOwIlFwK~DiGbDoCdEmApI`@~GrEbOTrCUrC_AdCcBjB}BdAoFxAgFr@iGr@cDVcg@|DuOzAmFjBs_@nUcUlO{H|CqJdBuNh@e^wCkUe@uQ|@yEWkKoCiGU_En@{k@|JuPvCyU`EiX~CeBl@mCdAcB\\mBD{XiEjKsi@lDgPJsDoAmCoBaAmC[qPFyw@ZeSOsNgBsJeB{QoG}OaAwP}@uDRuCzA}HjI{EjAuDi@_KmIkGsB_H_@ig@~IgGRuDOkDo@aCuBkG{GeMeMaKkI_LmJcOsKuH_HePaHeEBcTEgUFoPeAcKtBmItJaZxXeAx@sJnHqYvT_MvLc|@tn@eHbIiEvIgDdH}BpMxAhTpB`PvNjaAfB~KtN~aA`@~Oe@pIsNbkAmCp^m@`^s@pRsElV_HjQmQn`@oNnRaA~AgCbG}Ong@iF~PwJ`\\eDhPsFfm@{GlSmElKmEnGkGhKmEtMpAvFlCdGfHdG`GpCfExAxEpCjDjEzBdFv@xHJxHy@zIkDbJ{BnDyM|RkHvM{FxTcDfQqB~JaBzJq@pKMdMh@lRVjH`B|MfBdFvBnEfIbKhBbERrDh@nEDpFa@tF}@pH[hHCpJLdKVzJtAfLfG}OlA}AlGoJnLqGjLTnNxAtJxJpIzI"}],"summary":{"has_time_restrictions":false,"has_toll":true,"has_highway":true,"has_ferry":false,"min_lat":17.985924,"min_lon":-77.893694,"max_lat":18.480629,"max_lon":-76.793367,"time":9225.241,"length":176.554,"cost":9451.247},"status_message":"Found route between points","status":0,"units":"kilometers","language":"en-US"}}
+[2026-06-25T19:14:45Z] Route result: 176.6 km / 153 min
+[2026-06-25T19:14:45Z] STEP 6 COMPLETE
+[2026-06-25T19:14:45Z] PUSH - Saving state to github.com/Kman876/satnav-state
